@@ -1,6 +1,3 @@
-# Recursos del Curso - Introducción a la Ingeniería de Software
-
-**Navegación:** [Inicio](index.md) | [Syllabus](index.md#temario-y-cronograma-general) | [Entregas](index.md#lineamientos-de-certificacion-modalidad-portafolio)
 
 ---
 
