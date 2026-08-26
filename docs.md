@@ -5,3 +5,6 @@ Surgimiento del concepto Ingeniería de software
 [IS surgimiento.pdf](https://github.com/user-attachments/files/31280511/IS.surgimiento.pdf)
 
 Plantillas PSP (las actualizaremos y modificaremos algunas) https://drive.google.com/drive/folders/1gJC5kiwuZ_CvC2SRMS54LjVy__5Pa10c?usp=sharing
+
+Introducción PSP 
+[PSP_Resumen_Gestion_del_Tiempo_compressed.pdf](https://github.com/user-attachments/files/31487379/PSP_Resumen_Gestion_del_Tiempo_compressed.pdf)
