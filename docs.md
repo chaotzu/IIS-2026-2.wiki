@@ -8,3 +8,6 @@ Plantillas PSP (las actualizaremos y modificaremos algunas) https://drive.google
 
 Introducción PSP 
 [PSP_Resumen_Gestion_del_Tiempo_compressed.pdf](https://github.com/user-attachments/files/31487379/PSP_Resumen_Gestion_del_Tiempo_compressed.pdf)
+
+Aritmetica de apuntadores
+[practica_aritmetica_apuntadores_c.pdf](https://github.com/user-attachments/files/31745382/practica_aritmetica_apuntadores_c.pdf)
