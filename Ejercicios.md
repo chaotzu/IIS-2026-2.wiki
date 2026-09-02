@@ -9,3 +9,10 @@
 ## Matrices
 
 <img width="1149" height="1369" alt="matrices1" src="https://github.com/user-attachments/assets/c72327d8-5243-4e34-995f-04b46ad488e5" />
+
+---
+
+## Apuntadores
+
+<img width="941" height="1194" alt="iot pointer" src="https://github.com/user-attachments/assets/2a0bfb7d-866c-49a4-9728-e4641f9c6527" />
+
