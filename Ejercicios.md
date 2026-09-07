@@ -16,3 +16,7 @@
 
 <img width="941" height="1194" alt="iot pointer" src="https://github.com/user-attachments/assets/2a0bfb7d-866c-49a4-9728-e4641f9c6527" />
 
+## Aritmetica apuntadores
+
+<img width="1024" height="1536" alt="aritmetica apuntadores 3" src="https://github.com/user-attachments/assets/55e02d77-5c00-489f-adde-4c931800785f" />
+
