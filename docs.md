@@ -11,3 +11,6 @@ Introducción PSP
 
 Aritmetica de apuntadores
 [practica_aritmetica_apuntadores_c.pdf](https://github.com/user-attachments/files/31745382/practica_aritmetica_apuntadores_c.pdf)
+
+Git colaborativo
+[practica git.pdf](https://github.com/user-attachments/files/32060256/practica.git.pdf)
