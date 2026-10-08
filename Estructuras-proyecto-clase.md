@@ -27,7 +27,7 @@ En la wiki:
 ---
 
 ## Fecha
-
+29 Octubre 2026
 
 ## Formato de entrega
 
