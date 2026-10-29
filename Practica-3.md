@@ -25,6 +25,6 @@ En la wiki:
 
 ## Rubrica de evaluación
 
-* Codigo 30%
-* Documentacion 60%
-* Defensa en clase 10%
+* Codigo 25%
+* Documentacion 55%
+* Defensa en clase 20%
