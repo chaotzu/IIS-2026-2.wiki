@@ -2,7 +2,7 @@
 
 malloc, calloc, realloc y free: de un entero a arreglos y estructuras dinámicas
 
-Material de apoyo para el curso de programación en C. Cada sección agrega una sola idea a la anterior, de modo que se puede leer de corrido o retomar en el punto donde algo dejó de quedar claro.
+Material de apoyo
 
 ## Contenido
 
