@@ -1057,5 +1057,3 @@ free(e);
 ```
 
 ---
-
-Siguiente: [Archivos de texto en ANSI C](Archivos-de-texto-en-ANSI-C)
