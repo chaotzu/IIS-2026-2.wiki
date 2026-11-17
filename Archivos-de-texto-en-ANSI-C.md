@@ -2,7 +2,7 @@
 
 fopen, fprintf, fscanf, fgets y fclose: guardar y recuperar arreglos y estructuras dinámicas
 
-Material de apoyo, continuación del documento «[Manejo de memoria dinámica en ANSI C](Manejo-de-memoria-dinamica-en-ANSI-C)». Allí los datos vivían en el montón y desaparecían al terminar el programa; aquí aprenderás a guardarlos en un archivo de texto y a recuperarlos en la siguiente ejecución, reconstruyendo las estructuras dinámicas tal como estaban. 
+Material de apoyo, continuación del documento Manejo de memoria dinámica en ANSI C. Allí los datos vivían en el montón y desaparecían al terminar el programa; aquí aprenderás a guardarlos en un archivo de texto y a recuperarlos en la siguiente ejecución, reconstruyendo las estructuras dinámicas tal como estaban. 
 
 ## Contenido
 
