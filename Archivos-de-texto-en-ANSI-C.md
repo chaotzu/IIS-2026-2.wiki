@@ -1651,5 +1651,3 @@ if (!feof(f)) {
 ```
 
 ---
-
-Anterior: [Manejo de memoria dinámica en ANSI C](Manejo-de-memoria-dinamica-en-ANSI-C)
